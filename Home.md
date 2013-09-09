@@ -14,4 +14,4 @@
 * Live TFS 1.0 integration
 
 ### Cancelled TODOs:
-* 1.5 - TFS 1.0 Livestream / cast system (Blame Hani for hating Open Source). :(
+* 1.5 - TFS 1.0 Livestream / cast system (Blame Hani for Open-Source refusal). :(
