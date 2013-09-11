@@ -2,7 +2,7 @@
 
 ## Developement repository for the Znote AAC project.
 ### TODO 1.5:
-* TFS 1.0 House system
+* TFS 1.0 House system (95% done).
 * TFS 1.0 LUA scripts (Shop system, first items)
 
 ### TODO 1.6:
