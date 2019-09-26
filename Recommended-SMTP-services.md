@@ -9,7 +9,9 @@
 ## Gmail
 smtp.gmail.com
 Outgoing SMTP mail server: port 587; Encryption SSL (TLS) required
+
 **You should also configure your google account to accept foreign hosts accessing its SMTP server.**
+
 https://support.google.com/mail/answer/7126229?hl=en
 
 ## SendGrid
