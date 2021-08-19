@@ -1,6 +1,6 @@
 * Create a account: https://imgur.com/
 * Register an application: https://api.imgur.com/oauth2/addclient
-  * Pick "Anonymous authorization" without callback URL. 
+  * Pick option: `Anonymous usage without user authorization` without callback URL. 
 
 ![image](https://user-images.githubusercontent.com/1552144/102021177-405de100-3d7e-11eb-91b6-985e288c8b62.png)
 
